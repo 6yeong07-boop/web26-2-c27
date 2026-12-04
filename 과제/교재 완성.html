@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML5 Basic Page</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: #ddd; font-family: "Malgun Gothic", sans-serif; font-size: 13px; color: #222; }
+        ul { list-style: none; }
+        a { color: inherit; text-decoration: none; }
+
+        #wrap { width: 800px; margin: 30px auto; background: #fff; padding: 30px 20px; }
+
+        /* 헤더 */
+        header { padding: 20px 10px 10px; }
+        header h1 { font-size: 20px; }
+        header p { font-size: 11px; color: #555; margin-top: 4px; }
+
+        /* 상단 메뉴 */
+        nav { position: relative; border-top: 1px solid #ccc; border-bottom: 1px solid #ccc; height: 34px; margin-top: 10px; }
+        .outer-menu { float: left; }
+        .outer-menu-item { position: relative; float: left; }
+        .outer-menu-item > a { display: block; padding: 0 16px; height: 33px; line-height: 33px; }
+        .outer-menu-item:hover > a { background: #000; color: #fff; }
+
+        /* 풀다운(하위) 메뉴: 처음에는 숨겨 두고 jQuery로 show/hide */
+        .inner-menu { display: none; position: absolute; top: 33px; left: 0; width: 100px; background: #fff; border: 1px solid #ccc; z-index: 10; }
+        .inner-menu li a { display: block; padding: 6px 10px; }
+        .inner-menu li a:hover { background: #000; color: #fff; }
+
+        .search { float: right; margin-top: 5px; }
+        .search input { width: 120px; height: 22px; }
+        .search button { height: 22px; padding: 0 8px; }
+
+        /* 본문 + 사이드바 */
+        #content { overflow: hidden; margin-top: 20px; padding: 0 10px; }
+        main { float: left; width: 520px; }
+        aside { float: right; width: 160px; }
+
+        main h2 { font-size: 15px; }
+        main .date { font-size: 10px; color: #777; margin: 6px 0 12px; }
+        .photo { width: 430px; height: 280px; background: #c4c4c4; color: #888; font-size: 24px; text-align: center; line-height: 280px; margin-bottom: 14px; }
+        main p { font-size: 10px; line-height: 1.6; margin-bottom: 12px; color: #444; }
+
+        aside h3 { font-size: 11px; margin: 10px 0 4px; }
+        aside li { font-size: 10px; color: #666; line-height: 1.7; }
+
+        footer { text-align: center; font-size: 10px; color: #888; margin-top: 20px; }
+    </style>
+</head>
+<body>
+<div id="wrap">
+    <header>
+        <h1>HTML5 Example Preview</h1>
+        <p>한빛아카데미</p>
+    </header>
+
+    <nav>
+        <ul class="outer-menu">
+            <li class="outer-menu-item">
+                <a href="#">HTML5</a>
+                <ul class="inner-menu">
+                    <li><a href="#">데이터</a></li>
+                    <li><a href="#">데이터</a></li>
+                    <li><a href="#">데이터</a></li>
+                </ul>
+            </li>
+            <li class="outer-menu-item">
+                <a href="#">CSS3</a>
+                <ul class="inner-menu">
+                    <li><a href="#">데이터</a></li>
+                    <li><a href="#">데이터</a></li>
+                    <li><a href="#">데이터</a></li>
+                </ul>
+            </li>
+            <li class="outer-menu-item">
+                <a href="#">JavaScript</a>
+                <ul class="inner-menu">
+                    <li><a href="#">데이터</a></li>
+                    <li><a href="#">데이터</a></li>
+                    <li><a href="#">데이터</a></li>
+                    <li><a href="#">데이터</a></li>
+                    <li><a href="#">데이터</a></li>
+                    <li><a href="#">데이터</a></li>
+                    <li><a href="#">데이터</a></li>
+                    <li><a href="#">데이터</a></li>
+                </ul>
+            </li>
+        </ul>
+        <form class="search" onsubmit="return false;">
+            <input type="text">
+            <button type="button">검색</button>
+        </form>
+    </nav>
+
+    <div id="content">
+        <main>
+            <h2>HTML5 개요와 역사</h2>
+            <p class="date">2023년 05월 22일</p>
+            <div class="photo">430 x 280</div>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque ac mauris at risus consequat accumsan sit amet id leo. Fusce vestibulum erat vel consectetur aliquam. Integer a velit neque. Morbi at nibh a justo fringilla lobortis. Morbi vulputate nibh sem, ut volutpat ante placerat a. In arcu mi, ullamcorper ut est sit amet, ultrices consectetur dui. Sed a ullamcorper mi, quis pellentesque eros. Donec sit amet purus ac orci elementum maximus. Curabitur est nisl, blandit ut lectus non, placerat aliquet nunc.</p>
+            <p>Aenean ut bibendum augue. Cras id suscipit orci. Duis ex leo, placerat eu luctus id, porttitor et urna. Nullam pretium faucibus magna vel fermentum. Cras posuere ultrices ante in dapibus. Nulla at elit fermentum, nec varius sem facilisis. Quisque sed arcu ipsum. Mauris ornare sodales tortor congue pretium. Vestibulum vestibulum purus ex, vitae maximus nibh imperdiet eget. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae.</p>
+        </main>
+
+        <aside>
+            <h3>카테고리</h3>
+            <ul>
+                <li>데이터</li>
+                <li>데이터</li>
+                <li>데이터</li>
+            </ul>
+            <h3>최근 글</h3>
+            <ul>
+                <li>데이터</li>
+                <li>데이터</li>
+                <li>데이터</li>
+                <li>데이터</li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer>Copyright &copy; HTML5 Example Preview</footer>
+</div>
+
+<!-- [교재 456쪽 풀다운 메뉴 코드] 인터넷에 연결된 상태에서 열어야 jQuery가 불러와집니다. -->
+<script src="https://code.jquery.com/jquery-3.6.4.js"></script>
+<script>
+    $(document).ready(function () {
+        $('.outer-menu-item').hover(function () {
+            $(this).find('.inner-menu').show();
+        }, function () {
+            $(this).find('.inner-menu').hide();
+        });
+    });
+</script>
+</body>
+</html>
