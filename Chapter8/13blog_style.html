@@ -163,3 +163,118 @@
         .aside-list > h3 {
             font-size: 15px;
             font-weight: 600;}
+        .aside-list li { padding: 4px 0; font-size: 13px; }
+        .aside-list li > a { color: #383838; }
+        .aside-list li > a:hover { text-decoration: underline; }
+    </style>
+    <!-- 7. 본문 이미지 자리와 푸터 -->
+    <style>
+        .article-body .photo {
+            width: 430px; height: 280px;
+            background: #C4C4C4;
+            color: #888888;
+            font-size: 24px;
+            text-align: center; line-height: 280px;
+            margin-bottom: 14px;
+        }
+        .article-body p { margin-bottom: 12px; line-height: 1.6; }
+
+        /* 상단 메뉴 글자색: 기본 파란 링크색 대신 검정, 마우스를 올리면 흰색 */
+        .menu-title { color: #181818; }
+        .outer-menu-item:hover > .menu-title { color: white; }
+
+        #main-footer {
+            clear: both;
+            padding: 20px 0;
+            text-align: center;
+            font-size: 12px;
+            color: #6C6C6C;
+        }
+    </style>
+</head>
+<body>
+<div id="page-wrapper">
+    <header id="main-header">
+        <h1 class="master-title">HTML5 Example Preview</h1>
+        <p class="master-description">한빛아카데미</p>
+    </header>
+
+    <nav id="main-navigation">
+        <ul class="pull-left">
+            <li class="outer-menu-item">
+                <a class="menu-title" href="#">HTML5</a>
+                <ul class="inner-menu">
+                    <li class="inner-menu-item"><a href="#">데이터</a></li>
+                    <li class="inner-menu-item"><a href="#">데이터</a></li>
+                    <li class="inner-menu-item"><a href="#">데이터</a></li>
+                </ul>
+            </li>
+            <li class="outer-menu-item">
+                <a class="menu-title" href="#">CSS3</a>
+                <ul class="inner-menu">
+                    <li class="inner-menu-item"><a href="#">데이터</a></li>
+                    <li class="inner-menu-item"><a href="#">데이터</a></li>
+                    <li class="inner-menu-item"><a href="#">데이터</a></li>
+                </ul>
+            </li>
+            <li class="outer-menu-item">
+                <a class="menu-title" href="#">JavaScript</a>
+                <ul class="inner-menu">
+                    <li class="inner-menu-item"><a href="#">데이터</a></li>
+                    <li class="inner-menu-item"><a href="#">데이터</a></li>
+                    <li class="inner-menu-item"><a href="#">데이터</a></li>
+                    <li class="inner-menu-item"><a href="#">데이터</a></li>
+                    <li class="inner-menu-item"><a href="#">데이터</a></li>
+                    <li class="inner-menu-item"><a href="#">데이터</a></li>
+                    <li class="inner-menu-item"><a href="#">데이터</a></li>
+                    <li class="inner-menu-item"><a href="#">데이터</a></li>
+                </ul>
+            </li>
+        </ul>
+        <form class="search-bar pull-right" onsubmit="return false;">
+            <input class="input-search" type="text">
+            <input class="input-search-submit" type="submit" value="검색">
+        </form>
+    </nav>
+
+    <div id="content">
+        <section id="main-section">
+            <article>
+                <header class="article-header">
+                    <h2 class="article-title">HTML5 개요와 역사</h2>
+                    <span class="article-date">2023년 05월 22일</span>
+                </header>
+                <div class="article-body">
+                    <div class="photo">430 x 280</div>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque ac mauris at risus consequat accumsan sit amet id leo. Fusce vestibulum erat vel consectetur aliquam. Integer a velit neque. Morbi at nibh a justo fringilla lobortis. Morbi vulputate nibh sem, ut volutpat ante placerat a. In arcu mi, ullamcorper ut est sit amet, ultrices consectetur dui. Sed a ullamcorper mi, quis pellentesque eros. Donec sit amet purus ac orci elementum maximus. Curabitur est nisl, blandit ut lectus non, placerat aliquet nunc.</p>
+                    <p>Aenean ut bibendum augue. Cras id suscipit orci. Duis ex leo, placerat eu luctus id, porttitor et urna. Nullam pretium faucibus magna vel fermentum. Cras posuere ultrices ante in dapibus. Nulla at elit fermentum, nec varius sem facilisis. Quisque sed arcu ipsum. Mauris ornare sodales tortor congue pretium. Vestibulum vestibulum purus ex, vitae maximus nibh imperdiet eget. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae.</p>
+                </div>
+            </article>
+        </section>
+
+        <aside id="main-aside">
+            <div class="aside-list">
+                <h3>카테고리</h3>
+                <ul>
+                    <li><a href="#">데이터</a></li>
+                    <li><a href="#">데이터</a></li>
+                    <li><a href="#">데이터</a></li>
+                </ul>
+            </div>
+            <div class="aside-list">
+                <h3>최근 글</h3>
+                <ul>
+                    <li><a href="#">데이터</a></li>
+                    <li><a href="#">데이터</a></li>
+                    <li><a href="#">데이터</a></li>
+                    <li><a href="#">데이터</a></li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+
+    <footer id="main-footer">Copyright &copy; HTML5 Example Preview</footer>
+</div>
+
+</body>
+</html>
